@@ -1,8 +1,10 @@
 # Chippytea tokenizer
 
-A private experiment in fitting more text into a fixed model context. We learned our own byte dictionary from public material. CT02 Pairs replaces a repeated pair of pieces with one reference to an earlier occurrence in the same passage. A small decoder reads the two pieces in order and writes ordinary tokens.
+How much more text can a language model read if it can refer back to words it has already seen?
 
-**Decision on 23 December 2026 — keep the current Chippytea tokenizer.** The new encoder is fast. The [first training pilot](independent/tokenizer/pilot/REPORT.md) failed its accuracy target. Both the compressed model and its literal control usually gave the same answer to two different questions. The original model and its training run remain unchanged and on hold.
+Chippytea learns a dictionary of byte sequences from public material. Its CT02 Pairs encoder replaces two repeated tokens with a single reference to their earlier occurrence in the same passage. A small decoder reads the two tokens in order and writes ordinary tokens.
+
+**Research prototype.** Pairs used 15.4% fewer positions than Qwen3 on 46 long passages. The [first training pilot](independent/tokenizer/pilot/REPORT.md) failed its accuracy target. Models with and without compression usually gave the same answer to two different questions. Existing Chippytea checkpoints still use their original tokenizer.
 
 ## What got faster
 
@@ -16,7 +18,7 @@ Warm serial encoding on an M4 Max, in decimal MB of source text per second. Each
 
 Mode 1 combines two passes and reuses Python integer objects. Mode 3 was slightly faster on long and mixed serial calls. We chose mode 1 for packed batches. With 32 work items it reached a median **1,944 MB/s** over 30 rounds on 696 warm strings, 2,690,508 bytes in all. Settings from 16 to 32 were within 2% of each other. This is a practical plateau on this machine. The packed path returns 16-bit buffers, skips disk reads and excludes reference resolution and model execution. Its speed cannot be compared directly with the serial table.
 
-On 46 long passages Pairs used 15.4% fewer positions than Qwen3. The separate Copy format saved 30.0% but can refer to 24 pieces at once. Only Pairs was used for the causal model pilot. These selected passages favour repeated text. We have no evidence of a general model speed or intelligence gain.
+On the same 46 passages, a separate format called Copy saved 30.0% by referring to as many as 24 pieces at once. Only Pairs was used for the causal model pilot. These selected passages favour repeated text. We have no evidence of a general model speed or intelligence gain.
 
 ## Research record
 
@@ -25,7 +27,7 @@ On 46 long passages Pairs used 15.4% fewer positions than Qwen3. The separate Co
 - [Speed decision](independent/tokenizer/fast/GATE.md), [serial and batch samples](independent/tokenizer/fast/bench.json) and [worker sweep](independent/tokenizer/fast/sweep.json)
 - [Frozen pilot plan](independent/tokenizer/pilot/PLAN.md), [results](independent/tokenizer/pilot/aggregate.json) and [decision](independent/tokenizer/pilot/REPORT.md)
 
-The .ct and .bin files contain tokenizer dictionaries. This repository has no neural weights, private corpora, individual model responses or training logs. Review source rights before distribution.
+The `.ct` and `.bin` files contain tokenizer dictionaries. The repository includes code, tests and aggregate measurements. It contains no model weights or source corpora. See [sources and notices](notices/README.md) for attribution and terms.
 
 ## Run locally
 

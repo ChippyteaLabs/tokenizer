@@ -20,7 +20,7 @@ The six-category result is sensitive to the mix. Chinese and generated records a
 
 ## What fits in 7 MiB
 
-We borrowed the fixed cache budget from [the long-memory study](https://github.com/richiemcilroy/sevenmb). Here we count how many original UTF-8 bytes fit without cutting a character. We do not run retrieval or measure model recall.
+We used a fixed 7 MiB cache budget. Here we count how many original UTF-8 bytes fit without cutting a character. We do not run retrieval or measure model recall.
 
 We model the grown model with 24 independent BF16 key/value histories, one head and 128 dimensions. Each position costs 12,288 bytes. A 7 MiB limit allows 597 positions in principle. Allocating in blocks of 256 leaves 512, or 6 MiB. Reserve 96 for framing, the question and generation. The other 416 hold source text. This is a projection, with no cross-layer sharing, speculation or quantisation. Actual runtime allocation needs a separate check. Model weights, source text and the CPU cache are outside this limit.
 
@@ -54,7 +54,7 @@ The optional [passage cache](passages.py) only reuses a complete input with iden
 * [CPython 3.13.9](https://www.python.org/downloads/release/python-3139/) supplied source and documentation under the [Python terms](https://docs.python.org/3/license.html). We split by file path before training and held out C. Files can share boilerplate.
 * The [Kubernetes documentation contributors](https://github.com/kubernetes/website) supplied translated prose under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We extracted script runs and learned adjacent byte merges. The exact paths are in reserve.py.
 * Evaluation used [MDN contributors](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license), the Go project and Microsoft TypeScript. We used their files for counts and timing only. The guides cover the same topics in translation, so slices are correlated.
-* A new vocabulary does not settle rights in the training data or earlier model lineage. This is a local research artifact. Confirm all rights and notices before external release.
+* A new vocabulary does not settle rights in the training data or earlier model lineage. See the [source notices](../../notices/README.md) for attribution and terms.
 
 ## Run from the repository root
 
