@@ -1,0 +1,229 @@
+{
+  "winner": {
+    "layout": "triple",
+    "vocab": 40960,
+    "counts": {
+      "docs": 17332,
+      "code": 18803,
+      "english": 18331,
+      "european": 22540,
+      "chinese": 72153,
+      "numeric": 37190
+    },
+    "hash_full": "3503417e7467e7f9e43fb0de4cf89b2c5fdae6876ffd50698df2b6e9d06a99ef",
+    "relative": 0.843781411301065
+  },
+  "sha256": "5718808947b1d32dab10dc406923d5a5fbea8f1fd36e83d528ef94d30e64bb56",
+  "grid": [
+    {
+      "layout": "single",
+      "vocab": 16384,
+      "counts": {
+        "docs": 19501,
+        "code": 20740,
+        "english": 20939,
+        "european": 25823,
+        "chinese": 81372,
+        "numeric": 58818
+      },
+      "hash_full": "c0033a3260c3dfcaf300b44fae29a2385e7e1d1de3fbd406805828e0fa99162b",
+      "relative": 1.0
+    },
+    {
+      "layout": "single",
+      "vocab": 24576,
+      "counts": {
+        "docs": 18945,
+        "code": 20272,
+        "english": 20364,
+        "european": 24311,
+        "chinese": 76424,
+        "numeric": 58818
+      },
+      "hash_full": "c0033a3260c3dfcaf300b44fae29a2385e7e1d1de3fbd406805828e0fa99162b",
+      "relative": 0.9670172033788639
+    },
+    {
+      "layout": "single",
+      "vocab": 32768,
+      "counts": {
+        "docs": 18619,
+        "code": 20094,
+        "english": 20032,
+        "european": 23368,
+        "chinese": 73128,
+        "numeric": 58818
+      },
+      "hash_full": "c0033a3260c3dfcaf300b44fae29a2385e7e1d1de3fbd406805828e0fa99162b",
+      "relative": 0.9473208220839114
+    },
+    {
+      "layout": "single",
+      "vocab": 40960,
+      "counts": {
+        "docs": 18424,
+        "code": 19950,
+        "english": 19842,
+        "european": 22630,
+        "chinese": 70570,
+        "numeric": 57245
+      },
+      "hash_full": "c0033a3260c3dfcaf300b44fae29a2385e7e1d1de3fbd406805828e0fa99162b",
+      "relative": 0.9285249668589605
+    },
+    {
+      "layout": "single",
+      "vocab": 49152,
+      "counts": {
+        "docs": 18303,
+        "code": 19862,
+        "english": 19528,
+        "european": 22160,
+        "chinese": 68893,
+        "numeric": 57245
+      },
+      "hash_full": "c0033a3260c3dfcaf300b44fae29a2385e7e1d1de3fbd406805828e0fa99162b",
+      "relative": 0.9178160264075881
+    },
+    {
+      "layout": "phrase",
+      "vocab": 16384,
+      "counts": {
+        "docs": 18879,
+        "code": 20405,
+        "english": 19734,
+        "european": 25787,
+        "chinese": 82323,
+        "numeric": 58818
+      },
+      "hash_full": "2a945adcd01bdbb891df430bac7defb01f56a63685d9e35b6f925dcbaeec6092",
+      "relative": 0.9841161136698624
+    },
+    {
+      "layout": "phrase",
+      "vocab": 24576,
+      "counts": {
+        "docs": 18233,
+        "code": 19899,
+        "english": 19020,
+        "european": 24248,
+        "chinese": 77462,
+        "numeric": 58818
+      },
+      "hash_full": "2a945adcd01bdbb891df430bac7defb01f56a63685d9e35b6f925dcbaeec6092",
+      "relative": 0.9489562999979687
+    },
+    {
+      "layout": "phrase",
+      "vocab": 32768,
+      "counts": {
+        "docs": 17820,
+        "code": 19608,
+        "english": 18593,
+        "european": 23202,
+        "chinese": 74007,
+        "numeric": 58818
+      },
+      "hash_full": "2a945adcd01bdbb891df430bac7defb01f56a63685d9e35b6f925dcbaeec6092",
+      "relative": 0.9258616873228025
+    },
+    {
+      "layout": "phrase",
+      "vocab": 40960,
+      "counts": {
+        "docs": 17586,
+        "code": 19475,
+        "english": 18309,
+        "european": 22487,
+        "chinese": 71881,
+        "numeric": 57245
+      },
+      "hash_full": "2a945adcd01bdbb891df430bac7defb01f56a63685d9e35b6f925dcbaeec6092",
+      "relative": 0.9071059784904661
+    },
+    {
+      "layout": "phrase",
+      "vocab": 49152,
+      "counts": {
+        "docs": 17417,
+        "code": 19353,
+        "english": 18098,
+        "european": 21910,
+        "chinese": 70329,
+        "numeric": 57245
+      },
+      "hash_full": "2a945adcd01bdbb891df430bac7defb01f56a63685d9e35b6f925dcbaeec6092",
+      "relative": 0.8960988473890287
+    },
+    {
+      "layout": "triple",
+      "vocab": 16384,
+      "counts": {
+        "docs": 18719,
+        "code": 19807,
+        "english": 19843,
+        "european": 26106,
+        "chinese": 83073,
+        "numeric": 39014
+      },
+      "hash_full": "3503417e7467e7f9e43fb0de4cf89b2c5fdae6876ffd50698df2b6e9d06a99ef",
+      "relative": 0.9262891679138955
+    },
+    {
+      "layout": "triple",
+      "vocab": 24576,
+      "counts": {
+        "docs": 18029,
+        "code": 19269,
+        "english": 19074,
+        "european": 24366,
+        "chinese": 77910,
+        "numeric": 38872
+      },
+      "hash_full": "3503417e7467e7f9e43fb0de4cf89b2c5fdae6876ffd50698df2b6e9d06a99ef",
+      "relative": 0.8877401508701095
+    },
+    {
+      "layout": "triple",
+      "vocab": 32768,
+      "counts": {
+        "docs": 17591,
+        "code": 18941,
+        "english": 18648,
+        "european": 23308,
+        "chinese": 74254,
+        "numeric": 38786
+      },
+      "hash_full": "3503417e7467e7f9e43fb0de4cf89b2c5fdae6876ffd50698df2b6e9d06a99ef",
+      "relative": 0.8634096720864877
+    },
+    {
+      "layout": "triple",
+      "vocab": 40960,
+      "counts": {
+        "docs": 17332,
+        "code": 18803,
+        "english": 18331,
+        "european": 22540,
+        "chinese": 72153,
+        "numeric": 37190
+      },
+      "hash_full": "3503417e7467e7f9e43fb0de4cf89b2c5fdae6876ffd50698df2b6e9d06a99ef",
+      "relative": 0.843781411301065
+    },
+    {
+      "layout": "triple",
+      "vocab": 49152,
+      "counts": {
+        "docs": 17149,
+        "code": 18669,
+        "english": 18133,
+        "european": 21968,
+        "chinese": 70428,
+        "numeric": 37184
+      },
+      "hash_full": "3503417e7467e7f9e43fb0de4cf89b2c5fdae6876ffd50698df2b6e9d06a99ef",
+      "relative": 0.8323226010090887
+    }
+  ]
+}

@@ -1,0 +1,3106 @@
+{
+  "bytes": 282633,
+  "samples": 70,
+  "machine": "arm64",
+  "python": "3.14.3",
+  "hf": "0.23.3",
+  "tiktoken": "0.14.0",
+  "qwen_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "models": {
+    "Qwen": {
+      "groups": {
+        "all": {
+          "ids": 84528,
+          "prefix": 1567.8857142857144
+        },
+        "code": {
+          "ids": 14736,
+          "prefix": 1816.8
+        },
+        "books": {
+          "ids": 26027,
+          "prefix": 1431.1
+        },
+        "guides": {
+          "ids": 29219,
+          "prefix": 1704.4
+        },
+        "numbers": {
+          "ids": 14546,
+          "prefix": 436.8
+        }
+      },
+      "slices": [
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 728,
+          "prefix": 1785,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 589,
+          "prefix": 2144,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 652,
+          "prefix": 1961,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 601,
+          "prefix": 2110,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 684,
+          "prefix": 1884,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 792,
+          "prefix": 1573,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 923,
+          "prefix": 1498,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3078,
+          "ids": 917,
+          "prefix": 1359,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 908,
+          "prefix": 1411,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 959,
+          "prefix": 1354,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 744,
+          "prefix": 1792,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 620,
+          "prefix": 2032,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 869,
+          "prefix": 1487,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 856,
+          "prefix": 1505,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 799,
+          "prefix": 1760,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 656,
+          "prefix": 2021,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 622,
+          "prefix": 1966,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 623,
+          "prefix": 2236,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 588,
+          "prefix": 2234,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 606,
+          "prefix": 2224,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 713,
+          "prefix": 1969,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 734,
+          "prefix": 1652,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 655,
+          "prefix": 1937,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 810,
+          "prefix": 1428,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 793,
+          "prefix": 1616,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5258,
+          "ids": 1416,
+          "prefix": 1572,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5992,
+          "ids": 1509,
+          "prefix": 1689,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6256,
+          "ids": 1507,
+          "prefix": 1808,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6056,
+          "ids": 1593,
+          "prefix": 1503,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 4914,
+          "ids": 1323,
+          "prefix": 1560,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4635,
+          "ids": 990,
+          "prefix": 1609,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4747,
+          "ids": 923,
+          "prefix": 1995,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4857,
+          "ids": 927,
+          "prefix": 2144,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4618,
+          "ids": 866,
+          "prefix": 2078,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4329,
+          "ids": 916,
+          "prefix": 1964,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4812,
+          "ids": 1280,
+          "prefix": 1694,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5054,
+          "ids": 1394,
+          "prefix": 1527,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5616,
+          "ids": 1544,
+          "prefix": 1594,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5178,
+          "ids": 1367,
+          "prefix": 1679,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4698,
+          "ids": 1267,
+          "prefix": 1526,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5022,
+          "ids": 1312,
+          "prefix": 1753,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5180,
+          "ids": 1394,
+          "prefix": 1573,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5384,
+          "ids": 1463,
+          "prefix": 1513,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5116,
+          "ids": 1332,
+          "prefix": 1775,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 4492,
+          "ids": 1191,
+          "prefix": 1452,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3082,
+          "ids": 788,
+          "prefix": 1481,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3072,
+          "ids": 793,
+          "prefix": 1557,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 751,
+          "prefix": 1686,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 734,
+          "prefix": 1681,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3090,
+          "ids": 801,
+          "prefix": 1661,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3164,
+          "ids": 1196,
+          "prefix": 1001,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3149,
+          "ids": 959,
+          "prefix": 1347,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3166,
+          "ids": 945,
+          "prefix": 1380,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3167,
+          "ids": 931,
+          "prefix": 1419,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3165,
+          "ids": 977,
+          "prefix": 1357,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8180,
+          "ids": 2434,
+          "prefix": 1419,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8304,
+          "ids": 2508,
+          "prefix": 1343,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2504,
+          "prefix": 1362,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8374,
+          "ids": 2511,
+          "prefix": 1402,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2595,
+          "prefix": 1358,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3100,
+          "ids": 903,
+          "prefix": 1480,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3107,
+          "ids": 914,
+          "prefix": 1435,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3111,
+          "ids": 911,
+          "prefix": 1424,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3110,
+          "ids": 938,
+          "prefix": 1390,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3104,
+          "ids": 934,
+          "prefix": 1439,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2892,
+          "prefix": 443,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2911,
+          "prefix": 435,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2897,
+          "prefix": 438,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2933,
+          "prefix": 432,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2913,
+          "prefix": 436,
+          "references": 0
+        }
+      ],
+      "size": 151669,
+      "load_ms": 94.82658305205405,
+      "table_bytes": null,
+      "encode": {
+        "MB_s": 5.942405567790206,
+        "runs": [
+          5.838017041053447,
+          6.07176895221238,
+          6.0444889166512255,
+          6.0104628536795435,
+          5.934031976666734,
+          5.889547371948402,
+          5.918860762807256,
+          5.950779158913678,
+          5.744242293035397,
+          5.985725774412392
+        ]
+      },
+      "decode": {
+        "MB_s": 41.81039674043658,
+        "runs": [
+          41.82895199334012,
+          41.6501924954409,
+          42.93159058920602,
+          42.26103323787582,
+          40.39176870137762,
+          42.95524968585232,
+          40.007972349310634,
+          41.408898533232474,
+          41.79184148753304,
+          42.06526141043266
+        ]
+      }
+    },
+    "QwenFast": {
+      "groups": {
+        "all": {
+          "ids": 84528,
+          "prefix": 1567.8857142857144
+        },
+        "code": {
+          "ids": 14736,
+          "prefix": 1816.8
+        },
+        "books": {
+          "ids": 26027,
+          "prefix": 1431.1
+        },
+        "guides": {
+          "ids": 29219,
+          "prefix": 1704.4
+        },
+        "numbers": {
+          "ids": 14546,
+          "prefix": 436.8
+        }
+      },
+      "slices": [
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 728,
+          "prefix": 1785,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 589,
+          "prefix": 2144,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 652,
+          "prefix": 1961,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 601,
+          "prefix": 2110,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 684,
+          "prefix": 1884,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 792,
+          "prefix": 1573,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 923,
+          "prefix": 1498,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3078,
+          "ids": 917,
+          "prefix": 1359,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 908,
+          "prefix": 1411,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 959,
+          "prefix": 1354,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 744,
+          "prefix": 1792,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 620,
+          "prefix": 2032,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 869,
+          "prefix": 1487,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 856,
+          "prefix": 1505,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 799,
+          "prefix": 1760,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 656,
+          "prefix": 2021,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 622,
+          "prefix": 1966,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 623,
+          "prefix": 2236,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 588,
+          "prefix": 2234,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 606,
+          "prefix": 2224,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 713,
+          "prefix": 1969,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 734,
+          "prefix": 1652,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 655,
+          "prefix": 1937,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 810,
+          "prefix": 1428,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 793,
+          "prefix": 1616,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5258,
+          "ids": 1416,
+          "prefix": 1572,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5992,
+          "ids": 1509,
+          "prefix": 1689,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6256,
+          "ids": 1507,
+          "prefix": 1808,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6056,
+          "ids": 1593,
+          "prefix": 1503,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 4914,
+          "ids": 1323,
+          "prefix": 1560,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4635,
+          "ids": 990,
+          "prefix": 1609,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4747,
+          "ids": 923,
+          "prefix": 1995,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4857,
+          "ids": 927,
+          "prefix": 2144,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4618,
+          "ids": 866,
+          "prefix": 2078,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4329,
+          "ids": 916,
+          "prefix": 1964,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4812,
+          "ids": 1280,
+          "prefix": 1694,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5054,
+          "ids": 1394,
+          "prefix": 1527,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5616,
+          "ids": 1544,
+          "prefix": 1594,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5178,
+          "ids": 1367,
+          "prefix": 1679,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4698,
+          "ids": 1267,
+          "prefix": 1526,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5022,
+          "ids": 1312,
+          "prefix": 1753,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5180,
+          "ids": 1394,
+          "prefix": 1573,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5384,
+          "ids": 1463,
+          "prefix": 1513,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5116,
+          "ids": 1332,
+          "prefix": 1775,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 4492,
+          "ids": 1191,
+          "prefix": 1452,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3082,
+          "ids": 788,
+          "prefix": 1481,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3072,
+          "ids": 793,
+          "prefix": 1557,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 751,
+          "prefix": 1686,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 734,
+          "prefix": 1681,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3090,
+          "ids": 801,
+          "prefix": 1661,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3164,
+          "ids": 1196,
+          "prefix": 1001,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3149,
+          "ids": 959,
+          "prefix": 1347,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3166,
+          "ids": 945,
+          "prefix": 1380,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3167,
+          "ids": 931,
+          "prefix": 1419,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3165,
+          "ids": 977,
+          "prefix": 1357,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8180,
+          "ids": 2434,
+          "prefix": 1419,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8304,
+          "ids": 2508,
+          "prefix": 1343,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2504,
+          "prefix": 1362,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8374,
+          "ids": 2511,
+          "prefix": 1402,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2595,
+          "prefix": 1358,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3100,
+          "ids": 903,
+          "prefix": 1480,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3107,
+          "ids": 914,
+          "prefix": 1435,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3111,
+          "ids": 911,
+          "prefix": 1424,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3110,
+          "ids": 938,
+          "prefix": 1390,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3104,
+          "ids": 934,
+          "prefix": 1439,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2892,
+          "prefix": 443,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2911,
+          "prefix": 435,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2897,
+          "prefix": 438,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2933,
+          "prefix": 432,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 2913,
+          "prefix": 436,
+          "references": 0
+        }
+      ],
+      "size": 151669,
+      "load_ms": 160.576666938141,
+      "table_bytes": null,
+      "encode": {
+        "MB_s": 24.057109018303656,
+        "runs": [
+          22.429337385696943,
+          24.730362460508008,
+          24.027033632644386,
+          24.57713951150421,
+          24.087184403962926,
+          23.557657845384455,
+          24.73550280197945,
+          23.22016944801027,
+          22.66579221889038,
+          24.469684120795478
+        ]
+      },
+      "decode": {
+        "MB_s": 171.2403654847722,
+        "runs": [
+          147.38700215109836,
+          172.42477429084406,
+          170.05595667870037,
+          176.6962042884776,
+          156.31638591812433,
+          178.77313706427555,
+          185.85619329943685,
+          163.8214751485292,
+          174.98685894399773,
+          167.044827918407
+        ]
+      }
+    },
+    "Reserve": {
+      "groups": {
+        "all": {
+          "ids": 94265,
+          "prefix": 1332.9142857142858
+        },
+        "code": {
+          "ids": 17796,
+          "prefix": 1510.25
+        },
+        "books": {
+          "ids": 26075,
+          "prefix": 1437.95
+        },
+        "guides": {
+          "ids": 42018,
+          "prefix": 1222.36
+        },
+        "numbers": {
+          "ids": 8376,
+          "prefix": 756.2
+        }
+      },
+      "slices": [
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 913,
+          "prefix": 1599,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 790,
+          "prefix": 1572,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 743,
+          "prefix": 1593,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 764,
+          "prefix": 1580,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 799,
+          "prefix": 1605,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 841,
+          "prefix": 1484,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 1109,
+          "prefix": 1318,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3078,
+          "ids": 1141,
+          "prefix": 991,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 995,
+          "prefix": 1327,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 1168,
+          "prefix": 1106,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 907,
+          "prefix": 1603,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 794,
+          "prefix": 1496,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 1074,
+          "prefix": 1214,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 1063,
+          "prefix": 1228,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 951,
+          "prefix": 1614,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 841,
+          "prefix": 1370,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 718,
+          "prefix": 1647,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 751,
+          "prefix": 1946,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 670,
+          "prefix": 2026,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 764,
+          "prefix": 1886,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 777,
+          "prefix": 1801,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 765,
+          "prefix": 1563,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 643,
+          "prefix": 1989,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 788,
+          "prefix": 1446,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 902,
+          "prefix": 1299,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5258,
+          "ids": 1821,
+          "prefix": 1190,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5992,
+          "ids": 1980,
+          "prefix": 1319,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6256,
+          "ids": 2049,
+          "prefix": 1341,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6056,
+          "ids": 2031,
+          "prefix": 1185,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 4914,
+          "ids": 1702,
+          "prefix": 1258,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4635,
+          "ids": 1600,
+          "prefix": 1022,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4747,
+          "ids": 1521,
+          "prefix": 1150,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4857,
+          "ids": 1596,
+          "prefix": 1333,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4618,
+          "ids": 1426,
+          "prefix": 1271,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4329,
+          "ids": 1404,
+          "prefix": 1180,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4812,
+          "ids": 1812,
+          "prefix": 1133,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5054,
+          "ids": 1994,
+          "prefix": 1057,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5616,
+          "ids": 2211,
+          "prefix": 1095,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5178,
+          "ids": 2034,
+          "prefix": 1059,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4698,
+          "ids": 1854,
+          "prefix": 1067,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5022,
+          "ids": 2270,
+          "prefix": 909,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5180,
+          "ids": 2286,
+          "prefix": 970,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5384,
+          "ids": 2353,
+          "prefix": 972,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5116,
+          "ids": 2248,
+          "prefix": 963,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 4492,
+          "ids": 1951,
+          "prefix": 987,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3082,
+          "ids": 784,
+          "prefix": 1329,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3072,
+          "ids": 765,
+          "prefix": 1557,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 698,
+          "prefix": 1823,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 699,
+          "prefix": 1759,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3090,
+          "ids": 751,
+          "prefix": 1716,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3164,
+          "ids": 1371,
+          "prefix": 824,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3149,
+          "ids": 945,
+          "prefix": 1371,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3166,
+          "ids": 959,
+          "prefix": 1365,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3167,
+          "ids": 888,
+          "prefix": 1487,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3165,
+          "ids": 926,
+          "prefix": 1413,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8180,
+          "ids": 2588,
+          "prefix": 1258,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8304,
+          "ids": 2515,
+          "prefix": 1334,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2592,
+          "prefix": 1316,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8374,
+          "ids": 2624,
+          "prefix": 1262,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2612,
+          "prefix": 1396,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3100,
+          "ids": 857,
+          "prefix": 1534,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3107,
+          "ids": 866,
+          "prefix": 1480,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3111,
+          "ids": 889,
+          "prefix": 1503,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3110,
+          "ids": 870,
+          "prefix": 1490,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3104,
+          "ids": 876,
+          "prefix": 1542,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1660,
+          "prefix": 746,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1674,
+          "prefix": 771,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1689,
+          "prefix": 761,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1675,
+          "prefix": 767,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1678,
+          "prefix": 736,
+          "references": 0
+        }
+      ],
+      "size": 43008,
+      "load_ms": 15.87029208894819,
+      "table_bytes": null,
+      "encode": {
+        "MB_s": 23.788195405490256,
+        "runs": [
+          22.92587072243346,
+          24.161139575070052,
+          23.351184521145516,
+          23.756661343195763,
+          23.819729467784754,
+          23.477019005941585,
+          24.133288317112296,
+          24.946276002639795,
+          23.113276094446533,
+          23.92187854030607
+        ]
+      },
+      "decode": {
+        "MB_s": 154.9769478231562,
+        "runs": [
+          142.49205949079908,
+          157.4155452257864,
+          155.47797845016566,
+          148.9011524530787,
+          144.37545495179108,
+          158.30092258610878,
+          162.40167829949786,
+          147.98825447656708,
+          154.47591719614675,
+          158.51906858205936
+        ]
+      }
+    },
+    "Static": {
+      "groups": {
+        "all": {
+          "ids": 79102,
+          "prefix": 1574.8
+        },
+        "code": {
+          "ids": 15410,
+          "prefix": 1762.4
+        },
+        "books": {
+          "ids": 25986,
+          "prefix": 1443.55
+        },
+        "guides": {
+          "ids": 29346,
+          "prefix": 1692.92
+        },
+        "numbers": {
+          "ids": 8360,
+          "prefix": 758.8
+        }
+      },
+      "slices": [
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 664,
+          "prefix": 1845,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 532,
+          "prefix": 2322,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 623,
+          "prefix": 2025,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 429,
+          "prefix": 2986,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 539,
+          "prefix": 2353,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 793,
+          "prefix": 1522,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 896,
+          "prefix": 1538,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3078,
+          "ids": 873,
+          "prefix": 1420,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 842,
+          "prefix": 1590,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 943,
+          "prefix": 1341,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 891,
+          "prefix": 1601,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 768,
+          "prefix": 1497,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 1032,
+          "prefix": 1285,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 974,
+          "prefix": 1332,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 952,
+          "prefix": 1615,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 848,
+          "prefix": 1338,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 707,
+          "prefix": 1644,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 723,
+          "prefix": 2000,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 652,
+          "prefix": 2047,
+          "references": 0
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 729,
+          "prefix": 1947,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 742,
+          "prefix": 1840,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 708,
+          "prefix": 1675,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 601,
+          "prefix": 2178,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 733,
+          "prefix": 1550,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 813,
+          "prefix": 1463,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5258,
+          "ids": 1315,
+          "prefix": 1678,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5992,
+          "ids": 1422,
+          "prefix": 1788,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6256,
+          "ids": 1328,
+          "prefix": 2291,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6056,
+          "ids": 1429,
+          "prefix": 1658,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 4914,
+          "ids": 1290,
+          "prefix": 1599,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4635,
+          "ids": 1091,
+          "prefix": 1517,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4747,
+          "ids": 950,
+          "prefix": 1930,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4857,
+          "ids": 935,
+          "prefix": 2161,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4618,
+          "ids": 893,
+          "prefix": 1778,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4329,
+          "ids": 980,
+          "prefix": 1839,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4812,
+          "ids": 1276,
+          "prefix": 1580,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5054,
+          "ids": 1347,
+          "prefix": 1617,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5616,
+          "ids": 1499,
+          "prefix": 1625,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5178,
+          "ids": 1420,
+          "prefix": 1621,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4698,
+          "ids": 1340,
+          "prefix": 1442,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5022,
+          "ids": 1413,
+          "prefix": 1480,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5180,
+          "ids": 1494,
+          "prefix": 1454,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5384,
+          "ids": 1535,
+          "prefix": 1458,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5116,
+          "ids": 1445,
+          "prefix": 1688,
+          "references": 0
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 4492,
+          "ids": 1347,
+          "prefix": 1413,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3082,
+          "ids": 801,
+          "prefix": 1320,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3072,
+          "ids": 739,
+          "prefix": 1665,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 706,
+          "prefix": 1811,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 701,
+          "prefix": 1751,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3090,
+          "ids": 747,
+          "prefix": 1743,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3164,
+          "ids": 1333,
+          "prefix": 854,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3149,
+          "ids": 952,
+          "prefix": 1364,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3166,
+          "ids": 970,
+          "prefix": 1340,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3167,
+          "ids": 905,
+          "prefix": 1457,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3165,
+          "ids": 939,
+          "prefix": 1377,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8180,
+          "ids": 2570,
+          "prefix": 1270,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8304,
+          "ids": 2499,
+          "prefix": 1343,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2566,
+          "prefix": 1328,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8374,
+          "ids": 2604,
+          "prefix": 1265,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2588,
+          "prefix": 1414,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3100,
+          "ids": 855,
+          "prefix": 1533,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3107,
+          "ids": 875,
+          "prefix": 1491,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3111,
+          "ids": 883,
+          "prefix": 1511,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3110,
+          "ids": 876,
+          "prefix": 1483,
+          "references": 0
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3104,
+          "ids": 877,
+          "prefix": 1551,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1654,
+          "prefix": 748,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1669,
+          "prefix": 773,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1687,
+          "prefix": 764,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1673,
+          "prefix": 770,
+          "references": 0
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1677,
+          "prefix": 739,
+          "references": 0
+        }
+      ],
+      "size": 55296,
+      "load_ms": 35.45712505001575,
+      "table_bytes": 4076732,
+      "encode": {
+        "MB_s": 116.16160500092352,
+        "runs": [
+          107.26789895222961,
+          116.28594939312899,
+          116.91325478529315,
+          116.43767048031728,
+          107.67824650486591,
+          112.0688322054403,
+          119.35515202702703,
+          120.55793121834178,
+          116.03726060871804,
+          108.1538314359514
+        ]
+      },
+      "decode": {
+        "MB_s": 180.13816784503814,
+        "runs": [
+          165.74683807087578,
+          182.92415358915994,
+          180.80319445652785,
+          181.5581342165647,
+          165.81179332148653,
+          180.12140524177488,
+          182.4910411622276,
+          174.6354616887984,
+          180.15493044830137,
+          176.24170105140283
+        ]
+      }
+    },
+    "Copy": {
+      "groups": {
+        "all": {
+          "ids": 60147,
+          "prefix": 2007.4714285714285
+        },
+        "code": {
+          "ids": 9886,
+          "prefix": 2501.7
+        },
+        "books": {
+          "ids": 21831,
+          "prefix": 1605.75
+        },
+        "guides": {
+          "ids": 21248,
+          "prefix": 2170.48
+        },
+        "numbers": {
+          "ids": 7182,
+          "prefix": 822.4
+        }
+      },
+      "slices": [
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 481,
+          "prefix": 2482,
+          "references": 100
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 284,
+          "prefix": 3072,
+          "references": 93
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 463,
+          "prefix": 2817,
+          "references": 91
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 251,
+          "prefix": 3072,
+          "references": 72
+        },
+        {
+          "group": "code",
+          "file": "types.ts",
+          "bytes": 3072,
+          "ids": 347,
+          "prefix": 3072,
+          "references": 66
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 539,
+          "prefix": 2071,
+          "references": 88
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 631,
+          "prefix": 2064,
+          "references": 130
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3078,
+          "ids": 577,
+          "prefix": 2247,
+          "references": 104
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 575,
+          "prefix": 2404,
+          "references": 111
+        },
+        {
+          "group": "code",
+          "file": "reader.go",
+          "bytes": 3072,
+          "ids": 640,
+          "prefix": 1759,
+          "references": 137
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 612,
+          "prefix": 2186,
+          "references": 121
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 402,
+          "prefix": 3072,
+          "references": 106
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 521,
+          "prefix": 2284,
+          "references": 148
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 468,
+          "prefix": 2415,
+          "references": 133
+        },
+        {
+          "group": "code",
+          "file": "path.rs",
+          "bytes": 3072,
+          "ids": 593,
+          "prefix": 2322,
+          "references": 118
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 571,
+          "prefix": 2267,
+          "references": 81
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 507,
+          "prefix": 2434,
+          "references": 106
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 531,
+          "prefix": 2490,
+          "references": 101
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 369,
+          "prefix": 3072,
+          "references": 73
+        },
+        {
+          "group": "code",
+          "file": "models.py",
+          "bytes": 3072,
+          "ids": 524,
+          "prefix": 2432,
+          "references": 92
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 576,
+          "prefix": 2127,
+          "references": 58
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 549,
+          "prefix": 2312,
+          "references": 54
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3076,
+          "ids": 509,
+          "prefix": 2532,
+          "references": 66
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 597,
+          "prefix": 1918,
+          "references": 79
+        },
+        {
+          "group": "guides",
+          "file": "functions-en-us.md",
+          "bytes": 3072,
+          "ids": 569,
+          "prefix": 2103,
+          "references": 68
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5258,
+          "ids": 978,
+          "prefix": 2161,
+          "references": 159
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 5992,
+          "ids": 1026,
+          "prefix": 2276,
+          "references": 192
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6256,
+          "ids": 936,
+          "prefix": 2793,
+          "references": 210
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 6056,
+          "ids": 1050,
+          "prefix": 2281,
+          "references": 204
+        },
+        {
+          "group": "guides",
+          "file": "functions-ja.md",
+          "bytes": 4914,
+          "ids": 874,
+          "prefix": 2226,
+          "references": 153
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4635,
+          "ids": 786,
+          "prefix": 2169,
+          "references": 109
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4747,
+          "ids": 766,
+          "prefix": 2399,
+          "references": 90
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4857,
+          "ids": 756,
+          "prefix": 2779,
+          "references": 82
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4618,
+          "ids": 718,
+          "prefix": 2357,
+          "references": 87
+        },
+        {
+          "group": "guides",
+          "file": "functions-ru.md",
+          "bytes": 4329,
+          "ids": 805,
+          "prefix": 2130,
+          "references": 68
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4812,
+          "ids": 871,
+          "prefix": 2187,
+          "references": 173
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5054,
+          "ids": 967,
+          "prefix": 2179,
+          "references": 197
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5616,
+          "ids": 1041,
+          "prefix": 1918,
+          "references": 230
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 5178,
+          "ids": 1052,
+          "prefix": 1969,
+          "references": 179
+        },
+        {
+          "group": "guides",
+          "file": "functions-ko.md",
+          "bytes": 4698,
+          "ids": 820,
+          "prefix": 1830,
+          "references": 164
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5022,
+          "ids": 1037,
+          "prefix": 1854,
+          "references": 165
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5180,
+          "ids": 1069,
+          "prefix": 2074,
+          "references": 205
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5384,
+          "ids": 1103,
+          "prefix": 1750,
+          "references": 252
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 5116,
+          "ids": 1063,
+          "prefix": 1963,
+          "references": 177
+        },
+        {
+          "group": "guides",
+          "file": "functions-zh-cn.md",
+          "bytes": 4492,
+          "ids": 730,
+          "prefix": 1975,
+          "references": 175
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3082,
+          "ids": 720,
+          "prefix": 1550,
+          "references": 45
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3072,
+          "ids": 669,
+          "prefix": 1900,
+          "references": 53
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 666,
+          "prefix": 1893,
+          "references": 33
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3080,
+          "ids": 664,
+          "prefix": 1854,
+          "references": 30
+        },
+        {
+          "group": "books",
+          "file": "829.txt",
+          "bytes": 3090,
+          "ids": 695,
+          "prefix": 1829,
+          "references": 28
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3164,
+          "ids": 1038,
+          "prefix": 1038,
+          "references": 137
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3149,
+          "ids": 833,
+          "prefix": 1494,
+          "references": 66
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3166,
+          "ids": 836,
+          "prefix": 1508,
+          "references": 75
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3167,
+          "ids": 801,
+          "prefix": 1539,
+          "references": 73
+        },
+        {
+          "group": "books",
+          "file": "14162.txt",
+          "bytes": 3165,
+          "ids": 829,
+          "prefix": 1527,
+          "references": 77
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8180,
+          "ids": 2007,
+          "prefix": 1622,
+          "references": 342
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8304,
+          "ids": 1880,
+          "prefix": 1631,
+          "references": 376
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2058,
+          "prefix": 1528,
+          "references": 322
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8374,
+          "ids": 2071,
+          "prefix": 1610,
+          "references": 311
+        },
+        {
+          "group": "books",
+          "file": "23865.txt",
+          "bytes": 8318,
+          "ids": 2034,
+          "prefix": 1655,
+          "references": 313
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3100,
+          "ids": 796,
+          "prefix": 1671,
+          "references": 38
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3107,
+          "ids": 820,
+          "prefix": 1556,
+          "references": 40
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3111,
+          "ids": 809,
+          "prefix": 1569,
+          "references": 52
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3110,
+          "ids": 813,
+          "prefix": 1536,
+          "references": 53
+        },
+        {
+          "group": "books",
+          "file": "7207.txt",
+          "bytes": 3104,
+          "ids": 792,
+          "prefix": 1605,
+          "references": 57
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1441,
+          "prefix": 811,
+          "references": 194
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1448,
+          "prefix": 826,
+          "references": 202
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1450,
+          "prefix": 824,
+          "references": 212
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1406,
+          "prefix": 835,
+          "references": 241
+        },
+        {
+          "group": "numbers",
+          "file": "numbers",
+          "bytes": 3072,
+          "ids": 1437,
+          "prefix": 816,
+          "references": 216
+        }
+      ],
+      "size": 65536,
+      "load_ms": 31.805082922801375,
+      "table_bytes": 4076732,
+      "encode": {
+        "MB_s": 109.90024016583803,
+        "runs": [
+          105.55361561084916,
+          109.73554337018065,
+          110.97969968300265,
+          110.98514716184505,
+          110.0649369614954,
+          102.21346232087157,
+          113.94961886166091,
+          112.49634310164684,
+          109.09665699862506,
+          101.49313223808241
+        ]
+      },
+      "decode": {
+        "MB_s": 190.10519497778262,
+        "runs": [
+          179.71584557687393,
+          190.97366276610552,
+          191.95173649855985,
+          189.23672718945969,
+          182.4959902060298,
+          187.42241379310346,
+          196.37519541427827,
+          191.7998511112031,
+          192.66053169734153,
+          188.6472448103035
+        ]
+      }
+    }
+  }
+}

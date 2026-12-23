@@ -1,0 +1,3038 @@
+{
+  "256": {
+    "nfc_changes": 0,
+    "bytes": 13789,
+    "Qwen": {
+      "tokens": 3682,
+      "prefix": 299.7608695652174,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 47,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 50,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 52,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 47,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 61,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 61,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 64,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 67,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 72,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 73,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 90,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 87,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 65,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 63,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 64,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 62,
+          "prefix": 256
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 70,
+          "prefix": 256
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 83,
+          "prefix": 259
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 62,
+          "prefix": 260
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 97,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 68,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 125,
+          "prefix": 502
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 56,
+          "prefix": 318
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 104,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 68,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 153,
+          "prefix": 484
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 61,
+          "prefix": 314
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 110,
+          "prefix": 268
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 77,
+          "prefix": 277
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 73,
+          "prefix": 444
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 61,
+          "prefix": 325
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 95,
+          "prefix": 271
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 80,
+          "prefix": 268
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 46,
+          "prefix": 342
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 35,
+          "prefix": 262
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 103,
+          "prefix": 278
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 66,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 64,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 66,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 60,
+          "prefix": 256
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 93,
+          "prefix": 265
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 74,
+          "prefix": 266
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 77,
+          "prefix": 266
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 72,
+          "prefix": 256
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 222,
+          "prefix": 704
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 236,
+          "prefix": 760
+        }
+      ],
+      "runs": [
+        22.999222740024887,
+        24.02089045749266,
+        22.856261975958574,
+        23.75709835704047,
+        25.560840695661202,
+        25.860452206268473,
+        26.256409865814113,
+        27.707337853098263,
+        27.397668545632644,
+        27.941236068895645,
+        28.00274564595789,
+        26.905365853658537
+      ],
+      "MB_s": 26.05843103604129,
+      "wins": 0
+    },
+    "Static": {
+      "tokens": 4008,
+      "prefix": 299.7608695652174,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 52,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 56,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 64,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 53,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 72,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 60,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 64,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 67,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 80,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 73,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 81,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 81,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 83,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 77,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 73,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 73,
+          "prefix": 256
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 91,
+          "prefix": 256
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 106,
+          "prefix": 259
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 72,
+          "prefix": 260
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 115,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 89,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 123,
+          "prefix": 502
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 63,
+          "prefix": 318
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 119,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 89,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 155,
+          "prefix": 484
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 72,
+          "prefix": 314
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 122,
+          "prefix": 268
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 93,
+          "prefix": 277
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 80,
+          "prefix": 444
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 72,
+          "prefix": 325
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 110,
+          "prefix": 271
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 93,
+          "prefix": 268
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 57,
+          "prefix": 342
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 42,
+          "prefix": 262
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 119,
+          "prefix": 278
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 70,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 67,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 57,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 59,
+          "prefix": 256
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 103,
+          "prefix": 265
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 74,
+          "prefix": 266
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 71,
+          "prefix": 266
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 65,
+          "prefix": 256
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 219,
+          "prefix": 704
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 232,
+          "prefix": 760
+        }
+      ],
+      "runs": [
+        89.61169780666125,
+        103.87193973634652,
+        88.67524115755627,
+        104.75973409306742,
+        101.57642725598527,
+        108.43221905053984,
+        101.38970588235294,
+        116.36286919831224,
+        110.49675056694794,
+        117.72892209178228,
+        116.89753980230252,
+        116.89753980230252
+      ],
+      "MB_s": 106.59597657180363,
+      "wins": 10
+    },
+    "Copy": {
+      "tokens": 3458,
+      "prefix": 299.7608695652174,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 50,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 51,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 36,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 51,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 56,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 57,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 54,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 66,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 68,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 62,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 68,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 72,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 69,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 75,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 49,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 64,
+          "prefix": 256
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 56,
+          "prefix": 256
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 101,
+          "prefix": 259
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 59,
+          "prefix": 260
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 96,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 55,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 112,
+          "prefix": 502
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 56,
+          "prefix": 318
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 94,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 55,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 142,
+          "prefix": 484
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 62,
+          "prefix": 314
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 102,
+          "prefix": 268
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 64,
+          "prefix": 277
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 80,
+          "prefix": 444
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 67,
+          "prefix": 325
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 102,
+          "prefix": 271
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 59,
+          "prefix": 268
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 54,
+          "prefix": 342
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 41,
+          "prefix": 262
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 110,
+          "prefix": 278
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 70,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 65,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 53,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 59,
+          "prefix": 256
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 99,
+          "prefix": 265
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 73,
+          "prefix": 266
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 70,
+          "prefix": 266
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 63,
+          "prefix": 256
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 191,
+          "prefix": 704
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 200,
+          "prefix": 760
+        }
+      ],
+      "runs": [
+        66.4664655014509,
+        77.46629213483146,
+        79.11435980997406,
+        68.65903511873049,
+        72.19371727748691,
+        79.49474800816336,
+        83.7600607441154,
+        79.95523573718971,
+        83.95129375951294,
+        83.7600607441154,
+        84.42262127065565,
+        83.46397593351452
+      ],
+      "MB_s": 79.72499187267653,
+      "wins": 28
+    },
+    "Pairs": {
+      "tokens": 3647,
+      "prefix": 299.7608695652174,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 50,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 53,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 45,
+          "prefix": 256
+        },
+        {
+          "file": "client.py",
+          "tokens": 51,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 61,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 57,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 57,
+          "prefix": 256
+        },
+        {
+          "file": "index.ts",
+          "tokens": 66,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 73,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 64,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 73,
+          "prefix": 256
+        },
+        {
+          "file": "flow.go",
+          "tokens": 75,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 74,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 75,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 60,
+          "prefix": 256
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 67,
+          "prefix": 256
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 71,
+          "prefix": 256
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 102,
+          "prefix": 259
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 64,
+          "prefix": 260
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 102,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 69,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 115,
+          "prefix": 502
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 58,
+          "prefix": 318
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 104,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 69,
+          "prefix": 256
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 146,
+          "prefix": 484
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 66,
+          "prefix": 314
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 109,
+          "prefix": 268
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 77,
+          "prefix": 277
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 80,
+          "prefix": 444
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 69,
+          "prefix": 325
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 104,
+          "prefix": 271
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 74,
+          "prefix": 268
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 55,
+          "prefix": 342
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 41,
+          "prefix": 262
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 112,
+          "prefix": 278
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 70,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 65,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 55,
+          "prefix": 256
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 59,
+          "prefix": 256
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 100,
+          "prefix": 265
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 73,
+          "prefix": 266
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 70,
+          "prefix": 266
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 63,
+          "prefix": 256
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 195,
+          "prefix": 704
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 209,
+          "prefix": 760
+        }
+      ],
+      "runs": [
+        73.50879344077022,
+        77.17709481885295,
+        77.72084974946031,
+        78.32834396532625,
+        69.78803951736982,
+        82.36320086968468,
+        74.92311537583812,
+        78.47679103967947,
+        82.96231228340393,
+        79.74346073549738,
+        75.05933328978597,
+        84.03622534799248
+      ],
+      "MB_s": 78.02459685739328,
+      "wins": 19
+    }
+  },
+  "1024": {
+    "nfc_changes": 0,
+    "bytes": 54346,
+    "Qwen": {
+      "tokens": 14387,
+      "prefix": 1103.0869565217392,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 231,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 174,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 230,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 197,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 249,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 263,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 257,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 270,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 472,
+          "prefix": 922
+        },
+        {
+          "file": "flow.go",
+          "tokens": 268,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 295,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 293,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 266,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 217,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 257,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 275,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 293,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 241,
+          "prefix": 1027
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 180,
+          "prefix": 1036
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 407,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 292,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 323,
+          "prefix": 1710
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 206,
+          "prefix": 1206
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 409,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 292,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 402,
+          "prefix": 1698
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 208,
+          "prefix": 1188
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 444,
+          "prefix": 1025
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 316,
+          "prefix": 1100
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 347,
+          "prefix": 1713
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 208,
+          "prefix": 1230
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 382,
+          "prefix": 1091
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 318,
+          "prefix": 1062
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 115,
+          "prefix": 1134
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 165,
+          "prefix": 1119
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 432,
+          "prefix": 1076
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 250,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 246,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 258,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 242,
+          "prefix": 1024
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 369,
+          "prefix": 1059
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 301,
+          "prefix": 1051
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 312,
+          "prefix": 1060
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 294,
+          "prefix": 1044
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 963,
+          "prefix": 1291
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 958,
+          "prefix": 1324
+        }
+      ],
+      "runs": [
+        20.917722444693858,
+        25.56406185688246,
+        24.79947905852697,
+        26.543157417636895,
+        27.359385815870617,
+        24.19814103634441,
+        24.715826660857527,
+        26.37995267277471,
+        26.07773512476008,
+        27.280991806064307,
+        27.02549484911354,
+        24.773579710699874
+      ],
+      "MB_s": 25.82089849082127,
+      "wins": 0
+    },
+    "Static": {
+      "tokens": 15422,
+      "prefix": 1094.5,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 255,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 197,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 220,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 210,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 282,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 276,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 279,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 274,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 414,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 300,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 291,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 282,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 335,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 269,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 296,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 336,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 362,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 272,
+          "prefix": 1027
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 223,
+          "prefix": 1036
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 460,
+          "prefix": 926
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 361,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 310,
+          "prefix": 1710
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 241,
+          "prefix": 1206
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 469,
+          "prefix": 897
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 361,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 426,
+          "prefix": 1586
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 262,
+          "prefix": 1188
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 492,
+          "prefix": 939
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 374,
+          "prefix": 1100
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 360,
+          "prefix": 1713
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 250,
+          "prefix": 1230
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 422,
+          "prefix": 1067
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 370,
+          "prefix": 1062
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 148,
+          "prefix": 1134
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 216,
+          "prefix": 1119
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 496,
+          "prefix": 935
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 240,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 240,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 228,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 221,
+          "prefix": 1024
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 392,
+          "prefix": 1059
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 283,
+          "prefix": 1051
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 294,
+          "prefix": 1060
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 272,
+          "prefix": 1044
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 924,
+          "prefix": 1352
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 937,
+          "prefix": 1354
+        }
+      ],
+      "runs": [
+        106.3522504892368,
+        116.0104000785556,
+        88.60158956592623,
+        106.20510134686188,
+        122.12584269662922,
+        123.46677511035584,
+        86.17225889415492,
+        115.8864634221755,
+        118.82153593878108,
+        123.97148560022812,
+        116.69518948527943,
+        105.86889991487007
+      ],
+      "MB_s": 115.94843175036556,
+      "wins": 14
+    },
+    "Copy": {
+      "tokens": 10605,
+      "prefix": 1124.4130434782608,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 208,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 169,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 137,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 192,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 196,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 206,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 215,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 218,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 235,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 250,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 237,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 227,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 228,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 181,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 174,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 183,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 142,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 259,
+          "prefix": 1027
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 158,
+          "prefix": 1036
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 188,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 141,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 276,
+          "prefix": 1710
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 159,
+          "prefix": 1206
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 182,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 141,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 365,
+          "prefix": 1698
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 165,
+          "prefix": 1188
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 191,
+          "prefix": 1104
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 166,
+          "prefix": 1100
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 316,
+          "prefix": 1713
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 167,
+          "prefix": 1230
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 223,
+          "prefix": 1091
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 148,
+          "prefix": 1062
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 120,
+          "prefix": 1134
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 137,
+          "prefix": 1119
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 208,
+          "prefix": 1102
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 239,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 231,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 214,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 211,
+          "prefix": 1024
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 363,
+          "prefix": 1059
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 273,
+          "prefix": 1051
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 269,
+          "prefix": 1060
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 260,
+          "prefix": 1044
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 755,
+          "prefix": 1582
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 682,
+          "prefix": 1807
+        }
+      ],
+      "runs": [
+        104.52842382230976,
+        112.78028534370947,
+        99.89302296513873,
+        94.50114157434666,
+        116.1033406468511,
+        115.9485223209333,
+        94.92054731355952,
+        85.75874061870768,
+        104.62904492737998,
+        116.97776935925474,
+        118.99480851045195,
+        93.73377648152524
+      ],
+      "MB_s": 104.57873437484487,
+      "wins": 44
+    },
+    "Pairs": {
+      "tokens": 12480,
+      "prefix": 1119.2826086956522,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 223,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 174,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 169,
+          "prefix": 1024
+        },
+        {
+          "file": "client.py",
+          "tokens": 193,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 224,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 225,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 233,
+          "prefix": 1024
+        },
+        {
+          "file": "index.ts",
+          "tokens": 232,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 314,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 263,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 251,
+          "prefix": 1024
+        },
+        {
+          "file": "flow.go",
+          "tokens": 242,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 272,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 215,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 225,
+          "prefix": 1024
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 250,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 238,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 263,
+          "prefix": 1027
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 185,
+          "prefix": 1036
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 308,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 237,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 287,
+          "prefix": 1710
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 192,
+          "prefix": 1206
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 311,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 237,
+          "prefix": 1024
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 384,
+          "prefix": 1698
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 206,
+          "prefix": 1188
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 326,
+          "prefix": 1104
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 256,
+          "prefix": 1100
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 328,
+          "prefix": 1713
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 202,
+          "prefix": 1230
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 310,
+          "prefix": 1091
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 245,
+          "prefix": 1062
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 127,
+          "prefix": 1134
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 170,
+          "prefix": 1119
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 335,
+          "prefix": 1102
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 239,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 231,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 217,
+          "prefix": 1024
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 211,
+          "prefix": 1024
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 371,
+          "prefix": 1059
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 273,
+          "prefix": 1051
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 272,
+          "prefix": 1060
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 262,
+          "prefix": 1044
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 792,
+          "prefix": 1532
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 760,
+          "prefix": 1621
+        }
+      ],
+      "runs": [
+        107.89165966857848,
+        110.55305004444824,
+        103.04180563008018,
+        110.38441383288581,
+        107.70477800480793,
+        117.37796976241901,
+        93.23782972335407,
+        85.35453401789515,
+        95.54635086288134,
+        105.48340576348627,
+        108.54719803781755,
+        100.78071395456652
+      ],
+      "MB_s": 106.5940918841471,
+      "wins": 39
+    }
+  },
+  "3072": {
+    "nfc_changes": 0,
+    "bytes": 165785,
+    "Qwen": {
+      "tokens": 42298,
+      "prefix": 1714.7608695652175,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 672,
+          "prefix": 1860
+        },
+        {
+          "file": "client.py",
+          "tokens": 574,
+          "prefix": 2289
+        },
+        {
+          "file": "client.py",
+          "tokens": 658,
+          "prefix": 1872
+        },
+        {
+          "file": "client.py",
+          "tokens": 635,
+          "prefix": 2115
+        },
+        {
+          "file": "index.ts",
+          "tokens": 818,
+          "prefix": 1548
+        },
+        {
+          "file": "index.ts",
+          "tokens": 821,
+          "prefix": 1546
+        },
+        {
+          "file": "index.ts",
+          "tokens": 796,
+          "prefix": 1687
+        },
+        {
+          "file": "index.ts",
+          "tokens": 757,
+          "prefix": 1627
+        },
+        {
+          "file": "flow.go",
+          "tokens": 955,
+          "prefix": 922
+        },
+        {
+          "file": "flow.go",
+          "tokens": 781,
+          "prefix": 1577
+        },
+        {
+          "file": "flow.go",
+          "tokens": 843,
+          "prefix": 1464
+        },
+        {
+          "file": "flow.go",
+          "tokens": 847,
+          "prefix": 1453
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 819,
+          "prefix": 1596
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 736,
+          "prefix": 1707
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 775,
+          "prefix": 1679
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 840,
+          "prefix": 1570
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 915,
+          "prefix": 1470
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 667,
+          "prefix": 1778
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 478,
+          "prefix": 2674
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 968,
+          "prefix": 1064
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 1059,
+          "prefix": 1439
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 653,
+          "prefix": 2520
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 590,
+          "prefix": 2541
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 1312,
+          "prefix": 1041
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 1279,
+          "prefix": 1450
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 744,
+          "prefix": 1855
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 592,
+          "prefix": 2498
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 1358,
+          "prefix": 1025
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 1141,
+          "prefix": 1490
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 694,
+          "prefix": 2119
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 552,
+          "prefix": 2733
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 976,
+          "prefix": 1322
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 1231,
+          "prefix": 1408
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 487,
+          "prefix": 3086
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 516,
+          "prefix": 2647
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 1284,
+          "prefix": 1076
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 727,
+          "prefix": 1720
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 737,
+          "prefix": 1693
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 721,
+          "prefix": 1721
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 703,
+          "prefix": 1798
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 989,
+          "prefix": 1211
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 933,
+          "prefix": 1459
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 907,
+          "prefix": 1427
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 971,
+          "prefix": 1487
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 2881,
+          "prefix": 1291
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 2906,
+          "prefix": 1324
+        }
+      ],
+      "runs": [
+        23.23301685176751,
+        24.085132520892618,
+        27.633711844983853,
+        27.80461215932914,
+        27.703749602286553,
+        26.603815216737207,
+        23.45267316054213,
+        22.07572392089145,
+        24.26698795279483,
+        22.364593941344694,
+        25.752009630693955,
+        27.37890632676758
+      ],
+      "MB_s": 25.00949879174439,
+      "wins": 0
+    },
+    "Static": {
+      "tokens": 45872,
+      "prefix": 1561.391304347826,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 744,
+          "prefix": 1680
+        },
+        {
+          "file": "client.py",
+          "tokens": 636,
+          "prefix": 2027
+        },
+        {
+          "file": "client.py",
+          "tokens": 646,
+          "prefix": 2005
+        },
+        {
+          "file": "client.py",
+          "tokens": 698,
+          "prefix": 1907
+        },
+        {
+          "file": "index.ts",
+          "tokens": 893,
+          "prefix": 1464
+        },
+        {
+          "file": "index.ts",
+          "tokens": 860,
+          "prefix": 1425
+        },
+        {
+          "file": "index.ts",
+          "tokens": 825,
+          "prefix": 1590
+        },
+        {
+          "file": "index.ts",
+          "tokens": 752,
+          "prefix": 1570
+        },
+        {
+          "file": "flow.go",
+          "tokens": 939,
+          "prefix": 1031
+        },
+        {
+          "file": "flow.go",
+          "tokens": 917,
+          "prefix": 1422
+        },
+        {
+          "file": "flow.go",
+          "tokens": 844,
+          "prefix": 1425
+        },
+        {
+          "file": "flow.go",
+          "tokens": 910,
+          "prefix": 1475
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 987,
+          "prefix": 1343
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 902,
+          "prefix": 1483
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 864,
+          "prefix": 1524
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 1000,
+          "prefix": 1303
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 1188,
+          "prefix": 1177
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 758,
+          "prefix": 1552
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 607,
+          "prefix": 2103
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 1104,
+          "prefix": 926
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 1263,
+          "prefix": 1179
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 718,
+          "prefix": 2505
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 703,
+          "prefix": 2177
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 1418,
+          "prefix": 897
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 1455,
+          "prefix": 1179
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 833,
+          "prefix": 1586
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 750,
+          "prefix": 1950
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 1455,
+          "prefix": 939
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 1295,
+          "prefix": 1227
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 761,
+          "prefix": 2029
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 671,
+          "prefix": 2198
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 1067,
+          "prefix": 1067
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 1505,
+          "prefix": 1185
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 651,
+          "prefix": 2421
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 670,
+          "prefix": 2129
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 1528,
+          "prefix": 935
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 690,
+          "prefix": 1778
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 709,
+          "prefix": 1747
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 668,
+          "prefix": 1939
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 680,
+          "prefix": 1870
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 993,
+          "prefix": 1139
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 887,
+          "prefix": 1516
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 849,
+          "prefix": 1521
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 980,
+          "prefix": 1573
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 2788,
+          "prefix": 1352
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 2811,
+          "prefix": 1354
+        }
+      ],
+      "runs": [
+        101.07300716354214,
+        108.86023917274491,
+        111.83116148990393,
+        122.25653777685352,
+        119.05924631119933,
+        121.62127464465841,
+        88.25392600479105,
+        97.28692792545903,
+        107.3534020768093,
+        110.63396730063397,
+        101.28394204910211,
+        118.9098039890748
+      ],
+      "MB_s": 109.74710323668944,
+      "wins": 11
+    },
+    "Copy": {
+      "tokens": 29605,
+      "prefix": 2404.6521739130435,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 559,
+          "prefix": 2212
+        },
+        {
+          "file": "client.py",
+          "tokens": 493,
+          "prefix": 2571
+        },
+        {
+          "file": "client.py",
+          "tokens": 466,
+          "prefix": 2777
+        },
+        {
+          "file": "client.py",
+          "tokens": 556,
+          "prefix": 2340
+        },
+        {
+          "file": "index.ts",
+          "tokens": 520,
+          "prefix": 2421
+        },
+        {
+          "file": "index.ts",
+          "tokens": 548,
+          "prefix": 2207
+        },
+        {
+          "file": "index.ts",
+          "tokens": 572,
+          "prefix": 2132
+        },
+        {
+          "file": "index.ts",
+          "tokens": 560,
+          "prefix": 2172
+        },
+        {
+          "file": "flow.go",
+          "tokens": 635,
+          "prefix": 1970
+        },
+        {
+          "file": "flow.go",
+          "tokens": 584,
+          "prefix": 1897
+        },
+        {
+          "file": "flow.go",
+          "tokens": 615,
+          "prefix": 2092
+        },
+        {
+          "file": "flow.go",
+          "tokens": 630,
+          "prefix": 1996
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 421,
+          "prefix": 3038
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 428,
+          "prefix": 2879
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 461,
+          "prefix": 2676
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 355,
+          "prefix": 3072
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 471,
+          "prefix": 2743
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 672,
+          "prefix": 1632
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 307,
+          "prefix": 3104
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 568,
+          "prefix": 2375
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 557,
+          "prefix": 2447
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 503,
+          "prefix": 3215
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 339,
+          "prefix": 3526
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 774,
+          "prefix": 2460
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 678,
+          "prefix": 2479
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 599,
+          "prefix": 2272
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 356,
+          "prefix": 3512
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 803,
+          "prefix": 2402
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 603,
+          "prefix": 2601
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 653,
+          "prefix": 2293
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 328,
+          "prefix": 3658
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 773,
+          "prefix": 2208
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 717,
+          "prefix": 2450
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 388,
+          "prefix": 3441
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 324,
+          "prefix": 3399
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 759,
+          "prefix": 2515
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 650,
+          "prefix": 1838
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 682,
+          "prefix": 1854
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 624,
+          "prefix": 2069
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 644,
+          "prefix": 1989
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 886,
+          "prefix": 1237
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 788,
+          "prefix": 1637
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 722,
+          "prefix": 1746
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 780,
+          "prefix": 1671
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 2133,
+          "prefix": 1582
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 2121,
+          "prefix": 1807
+        }
+      ],
+      "runs": [
+        95.7764428715197,
+        108.48028791100933,
+        115.47594254099315,
+        114.34765245376536,
+        119.33056549667025,
+        120.37026280556339,
+        120.30475123399722,
+        92.50533013943455,
+        101.26593876460258,
+        104.44518084889232,
+        93.65722759692112,
+        107.24922887425993
+      ],
+      "MB_s": 107.86475839263463,
+      "wins": 45
+    },
+    "Pairs": {
+      "tokens": 35765,
+      "prefix": 1978.5434782608695,
+      "parts": [
+        {
+          "file": "client.py",
+          "tokens": 620,
+          "prefix": 1981
+        },
+        {
+          "file": "client.py",
+          "tokens": 530,
+          "prefix": 2420
+        },
+        {
+          "file": "client.py",
+          "tokens": 529,
+          "prefix": 2497
+        },
+        {
+          "file": "client.py",
+          "tokens": 587,
+          "prefix": 2225
+        },
+        {
+          "file": "index.ts",
+          "tokens": 655,
+          "prefix": 1824
+        },
+        {
+          "file": "index.ts",
+          "tokens": 644,
+          "prefix": 1855
+        },
+        {
+          "file": "index.ts",
+          "tokens": 642,
+          "prefix": 1940
+        },
+        {
+          "file": "index.ts",
+          "tokens": 609,
+          "prefix": 1994
+        },
+        {
+          "file": "flow.go",
+          "tokens": 754,
+          "prefix": 1544
+        },
+        {
+          "file": "flow.go",
+          "tokens": 698,
+          "prefix": 1719
+        },
+        {
+          "file": "flow.go",
+          "tokens": 683,
+          "prefix": 1832
+        },
+        {
+          "file": "flow.go",
+          "tokens": 713,
+          "prefix": 1787
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 660,
+          "prefix": 1733
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 618,
+          "prefix": 1966
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 628,
+          "prefix": 2043
+        },
+        {
+          "file": "ser.rs",
+          "tokens": 641,
+          "prefix": 1930
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 790,
+          "prefix": 1680
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 695,
+          "prefix": 1617
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 431,
+          "prefix": 3048
+        },
+        {
+          "file": "ml-en.md",
+          "tokens": 800,
+          "prefix": 1428
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 869,
+          "prefix": 1666
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 581,
+          "prefix": 2780
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 487,
+          "prefix": 2959
+        },
+        {
+          "file": "ml-ja.md",
+          "tokens": 1046,
+          "prefix": 1411
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 1029,
+          "prefix": 1657
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 684,
+          "prefix": 2190
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 519,
+          "prefix": 2757
+        },
+        {
+          "file": "ml-ko.md",
+          "tokens": 1084,
+          "prefix": 1427
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 908,
+          "prefix": 1772
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 685,
+          "prefix": 2218
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 473,
+          "prefix": 3157
+        },
+        {
+          "file": "ml-ru.md",
+          "tokens": 889,
+          "prefix": 1732
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 1064,
+          "prefix": 1660
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 485,
+          "prefix": 3084
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 464,
+          "prefix": 3035
+        },
+        {
+          "file": "ml-zh-CN.md",
+          "tokens": 1086,
+          "prefix": 1403
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 656,
+          "prefix": 1827
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 684,
+          "prefix": 1847
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 633,
+          "prefix": 2048
+        },
+        {
+          "file": "2274.txt",
+          "tokens": 650,
+          "prefix": 1973
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 913,
+          "prefix": 1211
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 800,
+          "prefix": 1625
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 744,
+          "prefix": 1700
+        },
+        {
+          "file": "13846.txt",
+          "tokens": 845,
+          "prefix": 1658
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 2271,
+          "prefix": 1532
+        },
+        {
+          "file": "23864.txt",
+          "tokens": 2289,
+          "prefix": 1621
+        }
+      ],
+      "runs": [
+        96.26534476621605,
+        106.66847680619325,
+        105.53114723627239,
+        107.56821921505728,
+        101.7996465550167,
+        108.15298051047867,
+        106.17599270406303,
+        76.66507280141394,
+        88.27544857889227,
+        94.10245494536682,
+        90.95946780056238,
+        103.74264490085048
+      ],
+      "MB_s": 102.77114572793359,
+      "wins": 45
+    }
+  }
+}

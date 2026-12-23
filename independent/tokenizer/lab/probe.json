@@ -1,0 +1,73 @@
+{
+  "last_is_ref": {
+    "train": 4096,
+    "novel": 1024,
+    "long": 976
+  },
+  "rows": 32,
+  "runs": [
+    {
+      "mode": "literal",
+      "seed": 123,
+      "train": 4096,
+      "novel": 1024,
+      "long": 128
+    },
+    {
+      "mode": "opaque",
+      "seed": 123,
+      "train": 4096,
+      "novel": 1024,
+      "long": 87
+    },
+    {
+      "mode": "mean",
+      "seed": 123,
+      "train": 4096,
+      "novel": 1024,
+      "long": 976
+    },
+    {
+      "mode": "literal",
+      "seed": 456,
+      "train": 4096,
+      "novel": 1024,
+      "long": 12
+    },
+    {
+      "mode": "opaque",
+      "seed": 456,
+      "train": 4096,
+      "novel": 1024,
+      "long": 17
+    },
+    {
+      "mode": "mean",
+      "seed": 456,
+      "train": 4096,
+      "novel": 1024,
+      "long": 976
+    },
+    {
+      "mode": "literal",
+      "seed": 789,
+      "train": 4096,
+      "novel": 1024,
+      "long": 155
+    },
+    {
+      "mode": "opaque",
+      "seed": 789,
+      "train": 4096,
+      "novel": 1024,
+      "long": 24
+    },
+    {
+      "mode": "mean",
+      "seed": 789,
+      "train": 4096,
+      "novel": 1024,
+      "long": 976
+    }
+  ]
+}

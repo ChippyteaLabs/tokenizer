@@ -1,0 +1,30 @@
+{
+  "uncached": {
+    "n": 720,
+    "median_us": 123.6455,
+    "p95_us": 345.583,
+    "hits_per_pass": 0,
+    "payload_bytes": 0
+  },
+  "cold": {
+    "n": 720,
+    "median_us": 134.458,
+    "p95_us": 374.917,
+    "hits_per_pass": 0,
+    "payload_bytes": 966162
+  },
+  "repeated": {
+    "n": 720,
+    "median_us": 9.7705,
+    "p95_us": 27.875,
+    "hits_per_pass": 144,
+    "payload_bytes": 966162
+  },
+  "edited": {
+    "n": 720,
+    "median_us": 138.792,
+    "p95_us": 389.917,
+    "hits_per_pass": 0,
+    "payload_bytes": 1932932
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "ids": 66250,
+  "last_is_ref": 2048,
+  "runs": [
+    {
+      "mode": "literal",
+      "seed": 862,
+      "four": 512,
+      "six": 512
+    },
+    {
+      "mode": "average",
+      "seed": 862,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "mode": "slots",
+      "seed": 862,
+      "four": 512,
+      "six": 512
+    },
+    {
+      "mode": "literal",
+      "seed": 863,
+      "four": 512,
+      "six": 512
+    },
+    {
+      "mode": "average",
+      "seed": 863,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "mode": "slots",
+      "seed": 863,
+      "four": 512,
+      "six": 512
+    },
+    {
+      "mode": "literal",
+      "seed": 864,
+      "four": 512,
+      "six": 512
+    },
+    {
+      "mode": "average",
+      "seed": 864,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "mode": "slots",
+      "seed": 864,
+      "four": 512,
+      "six": 512
+    }
+  ],
+  "slices": [
+    {
+      "group": "code",
+      "file": "types.ts",
+      "ids": 543,
+      "prefix": 2162
+    },
+    {
+      "group": "code",
+      "file": "types.ts",
+      "ids": 380,
+      "prefix": 3072
+    },
+    {
+      "group": "code",
+      "file": "types.ts",
+      "ids": 503,
+      "prefix": 2605
+    },
+    {
+      "group": "code",
+      "file": "types.ts",
+      "ids": 316,
+      "prefix": 3072
+    },
+    {
+      "group": "code",
+      "file": "types.ts",
+      "ids": 421,
+      "prefix": 3025
+    },
+    {
+      "group": "code",
+      "file": "reader.go",
+      "ids": 640,
+      "prefix": 1832
+    },
+    {
+      "group": "code",
+      "file": "reader.go",
+      "ids": 710,
+      "prefix": 1844
+    },
+    {
+      "group": "code",
+      "file": "reader.go",
+      "ids": 689,
+      "prefix": 1809
+    },
+    {
+      "group": "code",
+      "file": "reader.go",
+      "ids": 668,
+      "prefix": 1955
+    },
+    {
+      "group": "code",
+      "file": "reader.go",
+      "ids": 738,
+      "prefix": 1629
+    },
+    {
+      "group": "code",
+      "file": "path.rs",
+      "ids": 717,
+      "prefix": 1867
+    },
+    {
+      "group": "code",
+      "file": "path.rs",
+      "ids": 544,
+      "prefix": 2151
+    },
+    {
+      "group": "code",
+      "file": "path.rs",
+      "ids": 721,
+      "prefix": 1710
+    },
+    {
+      "group": "code",
+      "file": "path.rs",
+      "ids": 678,
+      "prefix": 1769
+    },
+    {
+      "group": "code",
+      "file": "path.rs",
+      "ids": 733,
+      "prefix": 1833
+    },
+    {
+      "group": "code",
+      "file": "models.py",
+      "ids": 681,
+      "prefix": 1767
+    },
+    {
+      "group": "code",
+      "file": "models.py",
+      "ids": 567,
+      "prefix": 2140
+    },
+    {
+      "group": "code",
+      "file": "models.py",
+      "ids": 588,
+      "prefix": 2326
+    },
+    {
+      "group": "code",
+      "file": "models.py",
+      "ids": 488,
+      "prefix": 2618
+    },
+    {
+      "group": "code",
+      "file": "models.py",
+      "ids": 592,
+      "prefix": 2200
+    },
+    {
+      "group": "guides",
+      "file": "functions-en-us.md",
+      "ids": 637,
+      "prefix": 2054
+    },
+    {
+      "group": "guides",
+      "file": "functions-en-us.md",
+      "ids": 608,
+      "prefix": 2026
+    },
+    {
+      "group": "guides",
+      "file": "functions-en-us.md",
+      "ids": 529,
+      "prefix": 2452
+    },
+    {
+      "group": "guides",
+      "file": "functions-en-us.md",
+      "ids": 637,
+      "prefix": 1799
+    },
+    {
+      "group": "guides",
+      "file": "functions-en-us.md",
+      "ids": 667,
+      "prefix": 1859
+    },
+    {
+      "group": "guides",
+      "file": "functions-ja.md",
+      "ids": 1090,
+      "prefix": 1936
+    },
+    {
+      "group": "guides",
+      "file": "functions-ja.md",
+      "ids": 1156,
+      "prefix": 2132
+    },
+    {
+      "group": "guides",
+      "file": "functions-ja.md",
+      "ids": 1065,
+      "prefix": 2618
+    },
+    {
+      "group": "guides",
+      "file": "functions-ja.md",
+      "ids": 1166,
+      "prefix": 1981
+    },
+    {
+      "group": "guides",
+      "file": "functions-ja.md",
+      "ids": 1024,
+      "prefix": 1904
+    },
+    {
+      "group": "guides",
+      "file": "functions-ru.md",
+      "ids": 900,
+      "prefix": 1649
+    },
+    {
+      "group": "guides",
+      "file": "functions-ru.md",
+      "ids": 829,
+      "prefix": 2223
+    },
+    {
+      "group": "guides",
+      "file": "functions-ru.md",
+      "ids": 820,
+      "prefix": 2437
+    },
+    {
+      "group": "guides",
+      "file": "functions-ru.md",
+      "ids": 772,
+      "prefix": 2146
+    },
+    {
+      "group": "guides",
+      "file": "functions-ru.md",
+      "ids": 867,
+      "prefix": 2022
+    },
+    {
+      "group": "guides",
+      "file": "functions-ko.md",
+      "ids": 1012,
+      "prefix": 1942
+    },
+    {
+      "group": "guides",
+      "file": "functions-ko.md",
+      "ids": 1091,
+      "prefix": 1891
+    },
+    {
+      "group": "guides",
+      "file": "functions-ko.md",
+      "ids": 1188,
+      "prefix": 1850
+    },
+    {
+      "group": "guides",
+      "file": "functions-ko.md",
+      "ids": 1167,
+      "prefix": 1874
+    },
+    {
+      "group": "guides",
+      "file": "functions-ko.md",
+      "ids": 1027,
+      "prefix": 1656
+    },
+    {
+      "group": "guides",
+      "file": "functions-zh-cn.md",
+      "ids": 1161,
+      "prefix": 1726
+    },
+    {
+      "group": "guides",
+      "file": "functions-zh-cn.md",
+      "ids": 1204,
+      "prefix": 1762
+    },
+    {
+      "group": "guides",
+      "file": "functions-zh-cn.md",
+      "ids": 1228,
+      "prefix": 1656
+    },
+    {
+      "group": "guides",
+      "file": "functions-zh-cn.md",
+      "ids": 1183,
+      "prefix": 1901
+    },
+    {
+      "group": "guides",
+      "file": "functions-zh-cn.md",
+      "ids": 984,
+      "prefix": 1666
+    },
+    {
+      "group": "books",
+      "file": "829.txt",
+      "ids": 742,
+      "prefix": 1487
+    },
+    {
+      "group": "books",
+      "file": "829.txt",
+      "ids": 684,
+      "prefix": 1847
+    },
+    {
+      "group": "books",
+      "file": "829.txt",
+      "ids": 672,
+      "prefix": 1875
+    },
+    {
+      "group": "books",
+      "file": "829.txt",
+      "ids": 669,
+      "prefix": 1839
+    },
+    {
+      "group": "books",
+      "file": "829.txt",
+      "ids": 709,
+      "prefix": 1784
+    },
+    {
+      "group": "books",
+      "file": "14162.txt",
+      "ids": 1132,
+      "prefix": 960
+    },
+    {
+      "group": "books",
+      "file": "14162.txt",
+      "ids": 867,
+      "prefix": 1427
+    },
+    {
+      "group": "books",
+      "file": "14162.txt",
+      "ids": 873,
+      "prefix": 1448
+    },
+    {
+      "group": "books",
+      "file": "14162.txt",
+      "ids": 823,
+      "prefix": 1524
+    },
+    {
+      "group": "books",
+      "file": "14162.txt",
+      "ids": 852,
+      "prefix": 1493
+    },
+    {
+      "group": "books",
+      "file": "23865.txt",
+      "ids": 2177,
+      "prefix": 1470
+    },
+    {
+      "group": "books",
+      "file": "23865.txt",
+      "ids": 2064,
+      "prefix": 1536
+    },
+    {
+      "group": "books",
+      "file": "23865.txt",
+      "ids": 2205,
+      "prefix": 1442
+    },
+    {
+      "group": "books",
+      "file": "23865.txt",
+      "ids": 2235,
+      "prefix": 1471
+    },
+    {
+      "group": "books",
+      "file": "23865.txt",
+      "ids": 2221,
+      "prefix": 1551
+    },
+    {
+      "group": "books",
+      "file": "7207.txt",
+      "ids": 809,
+      "prefix": 1629
+    },
+    {
+      "group": "books",
+      "file": "7207.txt",
+      "ids": 833,
+      "prefix": 1538
+    },
+    {
+      "group": "books",
+      "file": "7207.txt",
+      "ids": 829,
+      "prefix": 1563
+    },
+    {
+      "group": "books",
+      "file": "7207.txt",
+      "ids": 822,
+      "prefix": 1532
+    },
+    {
+      "group": "books",
+      "file": "7207.txt",
+      "ids": 810,
+      "prefix": 1599
+    },
+    {
+      "group": "numbers",
+      "file": "numbers",
+      "ids": 1460,
+      "prefix": 810
+    },
+    {
+      "group": "numbers",
+      "file": "numbers",
+      "ids": 1467,
+      "prefix": 824
+    },
+    {
+      "group": "numbers",
+      "file": "numbers",
+      "ids": 1475,
+      "prefix": 820
+    },
+    {
+      "group": "numbers",
+      "file": "numbers",
+      "ids": 1431,
+      "prefix": 831
+    },
+    {
+      "group": "numbers",
+      "file": "numbers",
+      "ids": 1460,
+      "prefix": 813
+    }
+  ]
+}

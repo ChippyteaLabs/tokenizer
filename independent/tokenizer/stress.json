@@ -1,0 +1,421 @@
+{
+  "arch": "arm64",
+  "python": "3.14.3",
+  "tiktoken": "0.14.0",
+  "hf": "0.23.3",
+  "kv_bytes": 12288,
+  "cap": 512,
+  "reserved": 96,
+  "results": {
+    "Chippytea": {
+      "vocab": 40960,
+      "load_ms": 15.37,
+      "source_bytes": 88203,
+      "tokens": 48601,
+      "encode_MB_s": 25.078,
+      "decode_MB_s": 144.892,
+      "mean_prefix_bytes": 1163.904761904762,
+      "domains": {
+        "server.go": {
+          "bytes": 9216,
+          "tokens": 3013,
+          "mean_prefix_bytes": 1292.6666666666667,
+          "per_slice": [
+            1422,
+            1186,
+            1270
+          ]
+        },
+        "scanner.ts": {
+          "bytes": 9216,
+          "tokens": 2954,
+          "mean_prefix_bytes": 1488,
+          "per_slice": [
+            1507,
+            2184,
+            773
+          ]
+        },
+        "en-us.md": {
+          "bytes": 9220,
+          "tokens": 2231,
+          "mean_prefix_bytes": 1799,
+          "per_slice": [
+            1612,
+            1749,
+            2036
+          ]
+        },
+        "ja.md": {
+          "bytes": 16552,
+          "tokens": 10682,
+          "mean_prefix_bytes": 983.3333333333334,
+          "per_slice": [
+            710,
+            610,
+            1630
+          ]
+        },
+        "ru.md": {
+          "bytes": 14107,
+          "tokens": 11940,
+          "mean_prefix_bytes": 632.3333333333334,
+          "per_slice": [
+            559,
+            486,
+            852
+          ]
+        },
+        "ko.md": {
+          "bytes": 14840,
+          "tokens": 11621,
+          "mean_prefix_bytes": 623.6666666666666,
+          "per_slice": [
+            602,
+            527,
+            742
+          ]
+        },
+        "zh-cn.md": {
+          "bytes": 15052,
+          "tokens": 6160,
+          "mean_prefix_bytes": 1328.3333333333333,
+          "per_slice": [
+            993,
+            896,
+            2096
+          ]
+        }
+      },
+      "sha256": "5718808947b1d32dab10dc406923d5a5fbea8f1fd36e83d528ef94d30e64bb56"
+    },
+    "SmolLM2": {
+      "vocab": 49152,
+      "load_ms": 25.7,
+      "source_bytes": 88203,
+      "tokens": 39700,
+      "encode_MB_s": 6.126,
+      "decode_MB_s": 32.106,
+      "mean_prefix_bytes": 1228.5714285714284,
+      "domains": {
+        "server.go": {
+          "bytes": 9216,
+          "tokens": 3107,
+          "mean_prefix_bytes": 1227.6666666666667,
+          "per_slice": [
+            1197,
+            1293,
+            1193
+          ]
+        },
+        "scanner.ts": {
+          "bytes": 9216,
+          "tokens": 2832,
+          "mean_prefix_bytes": 1507.3333333333333,
+          "per_slice": [
+            1508,
+            2170,
+            844
+          ]
+        },
+        "en-us.md": {
+          "bytes": 9220,
+          "tokens": 2469,
+          "mean_prefix_bytes": 1624,
+          "per_slice": [
+            1483,
+            1544,
+            1845
+          ]
+        },
+        "ja.md": {
+          "bytes": 16552,
+          "tokens": 8126,
+          "mean_prefix_bytes": 1167.3333333333333,
+          "per_slice": [
+            854,
+            781,
+            1867
+          ]
+        },
+        "ru.md": {
+          "bytes": 14107,
+          "tokens": 5809,
+          "mean_prefix_bytes": 1128,
+          "per_slice": [
+            1073,
+            992,
+            1319
+          ]
+        },
+        "ko.md": {
+          "bytes": 14840,
+          "tokens": 10346,
+          "mean_prefix_bytes": 684.6666666666666,
+          "per_slice": [
+            668,
+            582,
+            804
+          ]
+        },
+        "zh-cn.md": {
+          "bytes": 15052,
+          "tokens": 7011,
+          "mean_prefix_bytes": 1261,
+          "per_slice": [
+            886,
+            824,
+            2073
+          ]
+        }
+      },
+      "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+    },
+    "Qwen": {
+      "vocab": 151669,
+      "load_ms": 100.15,
+      "source_bytes": 88203,
+      "tokens": 22385,
+      "encode_MB_s": 6.867,
+      "decode_MB_s": 46.938,
+      "mean_prefix_bytes": 1792.095238095238,
+      "domains": {
+        "server.go": {
+          "bytes": 9216,
+          "tokens": 2515,
+          "mean_prefix_bytes": 1527,
+          "per_slice": [
+            1609,
+            1475,
+            1497
+          ]
+        },
+        "scanner.ts": {
+          "bytes": 9216,
+          "tokens": 2519,
+          "mean_prefix_bytes": 1799.6666666666667,
+          "per_slice": [
+            1829,
+            2686,
+            884
+          ]
+        },
+        "en-us.md": {
+          "bytes": 9220,
+          "tokens": 2096,
+          "mean_prefix_bytes": 1896.3333333333333,
+          "per_slice": [
+            1795,
+            1789,
+            2105
+          ]
+        },
+        "ja.md": {
+          "bytes": 16552,
+          "tokens": 4100,
+          "mean_prefix_bytes": 1891.3333333333333,
+          "per_slice": [
+            1578,
+            1597,
+            2499
+          ]
+        },
+        "ru.md": {
+          "bytes": 14107,
+          "tokens": 2808,
+          "mean_prefix_bytes": 2132.6666666666665,
+          "per_slice": [
+            2252,
+            2026,
+            2120
+          ]
+        },
+        "ko.md": {
+          "bytes": 14840,
+          "tokens": 4359,
+          "mean_prefix_bytes": 1369.3333333333333,
+          "per_slice": [
+            1614,
+            1342,
+            1152
+          ]
+        },
+        "zh-cn.md": {
+          "bytes": 15052,
+          "tokens": 3988,
+          "mean_prefix_bytes": 1928.3333333333333,
+          "per_slice": [
+            1548,
+            1575,
+            2662
+          ]
+        }
+      },
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    "cl100k": {
+      "vocab": 100277,
+      "load_ms": 46.61,
+      "source_bytes": 88203,
+      "tokens": 25576,
+      "encode_MB_s": 19.921,
+      "decode_MB_s": 178.323,
+      "mean_prefix_bytes": 1648.4285714285713,
+      "domains": {
+        "server.go": {
+          "bytes": 9216,
+          "tokens": 2498,
+          "mean_prefix_bytes": 1541,
+          "per_slice": [
+            1629,
+            1497,
+            1497
+          ]
+        },
+        "scanner.ts": {
+          "bytes": 9216,
+          "tokens": 2518,
+          "mean_prefix_bytes": 1799.6666666666667,
+          "per_slice": [
+            1829,
+            2686,
+            884
+          ]
+        },
+        "en-us.md": {
+          "bytes": 9220,
+          "tokens": 2086,
+          "mean_prefix_bytes": 1911.3333333333333,
+          "per_slice": [
+            1795,
+            1789,
+            2150
+          ]
+        },
+        "ja.md": {
+          "bytes": 16552,
+          "tokens": 5167,
+          "mean_prefix_bytes": 1593.3333333333333,
+          "per_slice": [
+            1275,
+            1268,
+            2237
+          ]
+        },
+        "ru.md": {
+          "bytes": 14107,
+          "tokens": 3376,
+          "mean_prefix_bytes": 1815.6666666666667,
+          "per_slice": [
+            1825,
+            1717,
+            1905
+          ]
+        },
+        "ko.md": {
+          "bytes": 14840,
+          "tokens": 5226,
+          "mean_prefix_bytes": 1187.6666666666667,
+          "per_slice": [
+            1248,
+            1253,
+            1062
+          ]
+        },
+        "zh-cn.md": {
+          "bytes": 15052,
+          "tokens": 4705,
+          "mean_prefix_bytes": 1690.3333333333333,
+          "per_slice": [
+            1224,
+            1322,
+            2525
+          ]
+        }
+      },
+      "sha256": "223921b76ee99bde995b7ff738513eef100fb51d18c93597a113bcffe865b2a7"
+    },
+    "Expanded": {
+      "vocab": 40960,
+      "load_ms": 14.79,
+      "source_bytes": 88203,
+      "tokens": 48803,
+      "encode_MB_s": 27.011,
+      "decode_MB_s": 134.268,
+      "mean_prefix_bytes": 1150.2380952380952,
+      "domains": {
+        "server.go": {
+          "bytes": 9216,
+          "tokens": 3058,
+          "mean_prefix_bytes": 1273.6666666666667,
+          "per_slice": [
+            1403,
+            1179,
+            1239
+          ]
+        },
+        "scanner.ts": {
+          "bytes": 9216,
+          "tokens": 2990,
+          "mean_prefix_bytes": 1465,
+          "per_slice": [
+            1485,
+            2135,
+            775
+          ]
+        },
+        "en-us.md": {
+          "bytes": 9220,
+          "tokens": 2280,
+          "mean_prefix_bytes": 1752.6666666666667,
+          "per_slice": [
+            1518,
+            1715,
+            2025
+          ]
+        },
+        "ja.md": {
+          "bytes": 16552,
+          "tokens": 10684,
+          "mean_prefix_bytes": 980.6666666666666,
+          "per_slice": [
+            699,
+            613,
+            1630
+          ]
+        },
+        "ru.md": {
+          "bytes": 14107,
+          "tokens": 11972,
+          "mean_prefix_bytes": 629.3333333333334,
+          "per_slice": [
+            554,
+            484,
+            850
+          ]
+        },
+        "ko.md": {
+          "bytes": 14840,
+          "tokens": 11687,
+          "mean_prefix_bytes": 619.6666666666666,
+          "per_slice": [
+            594,
+            523,
+            742
+          ]
+        },
+        "zh-cn.md": {
+          "bytes": 15052,
+          "tokens": 6132,
+          "mean_prefix_bytes": 1330.6666666666667,
+          "per_slice": [
+            990,
+            905,
+            2097
+          ]
+        }
+      },
+      "sha256": "9febfeaf31ea08a50319badcfa523c53eb1819738a20d701d870536c3a5a8130"
+    }
+  }
+}

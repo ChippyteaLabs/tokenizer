@@ -1,0 +1,90 @@
+{
+  "n": 2048,
+  "both_compressed": 1024,
+  "runs": [
+    {
+      "seed": 1221,
+      "mode": "literal",
+      "single": 1070,
+      "four": 253,
+      "six": 177
+    },
+    {
+      "seed": 1221,
+      "mode": "opaque",
+      "single": 71,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "seed": 1221,
+      "mode": "mean",
+      "single": 205,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "seed": 1221,
+      "mode": "ordered",
+      "single": 1473,
+      "four": 249,
+      "six": 256
+    },
+    {
+      "seed": 1222,
+      "mode": "literal",
+      "single": 1052,
+      "four": 111,
+      "six": 118
+    },
+    {
+      "seed": 1222,
+      "mode": "opaque",
+      "single": 59,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "seed": 1222,
+      "mode": "mean",
+      "single": 296,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "seed": 1222,
+      "mode": "ordered",
+      "single": 1932,
+      "four": 448,
+      "six": 463
+    },
+    {
+      "seed": 1223,
+      "mode": "literal",
+      "single": 1408,
+      "four": 192,
+      "six": 192
+    },
+    {
+      "seed": 1223,
+      "mode": "opaque",
+      "single": 2,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "seed": 1223,
+      "mode": "mean",
+      "single": 123,
+      "four": 0,
+      "six": 0
+    },
+    {
+      "seed": 1223,
+      "mode": "ordered",
+      "single": 1792,
+      "four": 384,
+      "six": 384
+    }
+  ]
+}
